@@ -1,0 +1,1441 @@
+/* ==========================================================================
+   ROUTE 05: NIVA OBJECTS — Home Decor and Lifestyle Objects
+   Logo-Matched Palette:
+     Deep Charcoal #24221F | Warm Sand #D9C6AD | Soft Beige #E8D8C3
+     Muted Terracotta #B9785E | Warm Taupe #A58C78 | Soft Ivory #F5F0E8
+   Typography: Playfair Display + Manrope
+   ========================================================================== */
+
+[data-brand="niva"] {
+  --bg: #f5f0e8;
+  --surface: #e8d8c3;
+  --ink: #24221f;
+  --ink-soft: #493f37;
+  --muted: #68594d;
+  --primary: #24221f;
+  --on-primary: #f5f0e8;
+  --accent: #b9785e;
+  --olive: #a58c78;
+  --sand: #d9c6ad;
+  --border: rgba(36, 34, 31, 0.14);
+  --border-strong: rgba(36, 34, 31, 0.34);
+  --placeholder-base-1: #efe5d8;
+  --placeholder-base-2: #d9c6ad;
+  --placeholder-a: rgba(185, 120, 94, 0.24);
+  --placeholder-b: rgba(165, 140, 120, 0.26);
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-manrope), system-ui, sans-serif;
+
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   NIVA OBJECTS — MINIMAL CORNER STAMP + VERTICAL GALLERY SPINE RAIL
+   ========================================================================== */
+
+[data-brand="niva"] .nv-mono-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 52px;
+  z-index: 95;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 18px clamp(20px, 4vw, 48px);
+  pointer-events: none;
+}
+
+[data-brand="niva"] .nv-mono-brand,
+[data-brand="niva"] .nv-mono-menu-orb {
+  pointer-events: auto;
+}
+
+[data-brand="niva"] .nv-mono-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+[data-brand="niva"] .nv-mono-logo {
+  display: inline-flex;
+  padding: 4px 10px 4px 0;
+  background: rgba(245, 240, 232, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1.5px solid var(--accent);
+}
+
+[data-brand="niva"] .nv-mono-logo img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+[data-brand="niva"] .nv-mono-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  background: rgba(245, 240, 232, 0.82);
+  padding: 3px 8px;
+}
+
+[data-brand="niva"] .nv-mono-back:hover {
+  color: var(--accent);
+}
+
+/* Circular Charcoal Gallery Index Button */
+[data-brand="niva"] .nv-mono-menu-orb {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--primary);
+  color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-shadow: 0 14px 32px rgba(36, 34, 31, 0.22);
+  transition: transform 0.28s ease, background 0.25s ease;
+}
+
+[data-brand="niva"] .nv-mono-menu-orb:hover {
+  background: var(--accent);
+  transform: scale(1.06);
+}
+
+[data-brand="niva"] .nv-mono-menu-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 20px;
+}
+
+[data-brand="niva"] .nv-mono-menu-lines i {
+  display: block;
+  height: 1.5px;
+  width: 100%;
+  background: currentColor;
+}
+
+[data-brand="niva"] .nv-mono-menu-word {
+  font-size: 0.56rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Fixed Right-Edge Vertical Architectural Spine */
+[data-brand="niva"] .nv-spine-rail {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 52px;
+  z-index: 94;
+  background: rgba(245, 240, 232, 0.94);
+  backdrop-filter: blur(12px);
+  border-left: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+}
+
+[data-brand="niva"] .nv-spine-tag {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.62rem;
+  letter-spacing: 0.24em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+[data-brand="niva"] .nv-spine-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+[data-brand="niva"] .nv-spine-link {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+[data-brand="niva"] .nv-spine-link span {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+[data-brand="niva"] .nv-spine-link small {
+  font-size: inherit;
+}
+
+[data-brand="niva"] .nv-spine-link:hover {
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-spine-top {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+[data-brand="niva"] .nv-spine-top:hover {
+  background: var(--primary);
+  color: var(--bg);
+}
+
+/* Split Full-Screen Gallery Index Overlay */
+[data-brand="niva"] .nv-index-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 170;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  animation: eaFadeIn 0.24s ease;
+}
+
+[data-brand="niva"] .nv-index-left {
+  background: var(--bg);
+  color: var(--ink);
+  padding: clamp(28px, 5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+[data-brand="niva"] .nv-index-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+[data-brand="niva"] .nv-index-close {
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+[data-brand="niva"] .nv-index-links {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+  margin: 32px 0;
+}
+
+[data-brand="niva"] .nv-index-link {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+  transition: padding-left 0.25s ease, color 0.2s ease;
+}
+
+[data-brand="niva"] .nv-index-link:hover {
+  padding-left: 14px;
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-index-num {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-index-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  line-height: 1;
+}
+
+[data-brand="niva"] .nv-index-foot {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+[data-brand="niva"] .nv-index-foot a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+[data-brand="niva"] .nv-index-right {
+  background: var(--primary);
+  color: var(--bg);
+  padding: clamp(28px, 5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow-y: auto;
+}
+
+[data-brand="niva"] .nv-index-right-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  color: var(--sand);
+}
+
+[data-brand="niva"] .nv-index-objects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+[data-brand="niva"] .nv-index-obj {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--bg);
+  font-size: 0.8rem;
+}
+
+[data-brand="niva"] .nv-index-obj img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: rgba(245, 240, 232, 0.1);
+  border-radius: 18px;
+  padding: 12px;
+}
+
+/* Offset content slightly from fixed right spine on desktop */
+[data-brand="niva"] main,
+[data-brand="niva"] .nv-alcove-footer {
+  padding-right: 52px;
+}
+
+[data-brand="niva"] .nv-hero {
+  padding-top: clamp(128px, 14vw, 168px) !important;
+}
+
+@media (max-width: 900px) {
+  [data-brand="niva"] .nv-spine-rail {
+    display: none;
+  }
+
+  [data-brand="niva"] .nv-mono-top {
+    right: 0;
+  }
+
+  [data-brand="niva"] main,
+  [data-brand="niva"] .nv-alcove-footer {
+    padding-right: 0;
+  }
+
+  [data-brand="niva"] .nv-index-overlay {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  [data-brand="niva"] .nv-index-right {
+    display: none;
+  }
+}
+
+/* Header */
+[data-brand="niva"] .nv-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: rgba(233, 221, 201, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+[data-brand="niva"] .nv-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 78px;
+}
+
+[data-brand="niva"] .nv-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+[data-brand="niva"] .nv-back {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  padding-right: 16px;
+  border-right: 1px solid var(--border);
+}
+
+[data-brand="niva"] .nv-back:hover {
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-logo {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+[data-brand="niva"] .nv-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+[data-brand="niva"] .nv-nav a {
+  font-size: 0.88rem;
+  text-decoration: none;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+[data-brand="niva"] .nv-nav a:hover {
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 24px;
+  background: var(--accent);
+  color: #f8f4ec;
+  text-decoration: none;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 0.24s ease;
+}
+
+[data-brand="niva"] .nv-btn:hover {
+  background: var(--olive);
+}
+
+[data-brand="niva"] .nv-btn-text {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+[data-brand="niva"] .nv-menu-btn {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+}
+
+/* Hero — Architectural Arch Magazine Spread */
+[data-brand="niva"] .nv-hero {
+  position: relative;
+  padding: clamp(48px, 7vw, 100px) 0 clamp(76px, 10vw, 136px);
+  overflow: hidden;
+}
+
+[data-brand="niva"] .nv-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(32px, 6vw, 84px);
+  align-items: center;
+}
+
+[data-brand="niva"] .nv-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+[data-brand="niva"] .nv-hero__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.9rem, 5.8vw, 5.3rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+
+[data-brand="niva"] .nv-hero__subcopy {
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  max-width: 36ch;
+  margin-bottom: 34px;
+}
+
+[data-brand="niva"] .nv-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+[data-brand="niva"] .nv-hero__arch {
+  position: relative;
+  max-width: 560px;
+  margin-left: auto;
+  width: 100%;
+}
+
+[data-brand="niva"] .nv-hero__arch-frame {
+  aspect-ratio: 2 / 3;
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+  background: var(--surface);
+  padding: 20px;
+}
+
+[data-brand="niva"] .nv-hero__arch-bg {
+  position: absolute;
+  top: 24px;
+  right: -24px;
+  width: 82%;
+  height: 82%;
+  border-radius: 999px 999px 0 0;
+  background: rgba(183, 103, 74, 0.2);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Philosophy */
+[data-brand="niva"] .nv-philosophy {
+  padding: clamp(72px, 10vw, 136px) 0;
+  background: var(--surface);
+}
+
+[data-brand="niva"] .nv-phil-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: center;
+}
+
+[data-brand="niva"] .nv-section-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 4.3vw, 3.7rem);
+  line-height: 1.06;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+
+[data-brand="niva"] .nv-phil-media {
+  aspect-ratio: 4 / 3;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--bg);
+  padding: 20px;
+}
+
+/* Shop by Space */
+[data-brand="niva"] .nv-spaces {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+
+[data-brand="niva"] .nv-spaces-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(24px, 3.5vw, 40px);
+  margin-top: 48px;
+  align-items: start;
+}
+
+[data-brand="niva"] .nv-space-item {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-decoration: none;
+}
+
+[data-brand="niva"] .nv-space-item:nth-child(1) { grid-column: span 5; }
+[data-brand="niva"] .nv-space-item:nth-child(2) { grid-column: span 7; margin-top: 32px; }
+[data-brand="niva"] .nv-space-item:nth-child(3) { grid-column: span 6; }
+[data-brand="niva"] .nv-space-item:nth-child(4) { grid-column: span 6; margin-top: -28px; }
+
+[data-brand="niva"] .nv-space-item__img {
+  aspect-ratio: 4 / 3;
+  background: var(--surface);
+  padding: 18px;
+}
+
+[data-brand="niva"] .nv-space-item__title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+}
+
+/* Signature Objects */
+[data-brand="niva"] .nv-objects {
+  padding: clamp(72px, 10vw, 136px) 0;
+  background: var(--surface);
+}
+
+[data-brand="niva"] .nv-object-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(48px, 7vw, 96px);
+  margin-top: 48px;
+}
+
+[data-brand="niva"] .nv-object-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 84px);
+  align-items: center;
+  padding-bottom: clamp(32px, 5vw, 56px);
+  border-bottom: 1px solid var(--border);
+}
+
+[data-brand="niva"] .nv-object-row:nth-child(even) .nv-object-row__media {
+  order: 2;
+}
+
+[data-brand="niva"] .nv-object-row__img {
+  aspect-ratio: 4 / 5;
+  border-radius: 28px;
+  overflow: hidden;
+  max-width: 480px;
+  width: 100%;
+  margin-inline: auto;
+  background: var(--bg);
+  padding: 20px;
+}
+
+[data-brand="niva"] .nv-object-row__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+[data-brand="niva"] .nv-object-row__price {
+  font-size: 1.05rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+[data-brand="niva"] .nv-object-row__btn {
+  margin-top: 20px;
+  min-height: 46px;
+  padding: 0 24px;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+[data-brand="niva"] .nv-object-row__btn:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+/* Material Stories */
+[data-brand="niva"] .nv-materials {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+
+[data-brand="niva"] .nv-mat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+  margin-top: 44px;
+}
+
+[data-brand="niva"] .nv-mat-item__img {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 18px;
+  background: var(--surface);
+  padding: 22px;
+}
+
+[data-brand="niva"] .nv-mat-item__title {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  margin-bottom: 8px;
+}
+
+/* Objects in Real Spaces */
+[data-brand="niva"] .nv-real-spaces {
+  padding: clamp(72px, 10vw, 136px) 0;
+  background: var(--olive);
+  color: #f8f4ec;
+}
+
+[data-brand="niva"] .nv-real-spaces .nv-section-title,
+[data-brand="niva"] .nv-real-spaces .nv-eyebrow {
+  color: #f8f4ec;
+}
+
+[data-brand="niva"] .nv-real-space {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  margin-top: 48px;
+}
+
+[data-brand="niva"] .nv-real-space__img {
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(245, 240, 232, 0.14);
+  padding: 20px;
+}
+
+[data-brand="niva"] .nv-real-space__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  margin-bottom: 10px;
+}
+
+/* Lookbook */
+[data-brand="niva"] .nv-lookbook {
+  padding: clamp(72px, 9vw, 128px) 0;
+  background: var(--surface);
+}
+
+[data-brand="niva"] .nv-lb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+  align-items: end;
+}
+
+[data-brand="niva"] .nv-lb-item:nth-child(2) .ea-media-frame {
+  border-radius: 999px 999px 0 0;
+}
+
+[data-brand="niva"] .nv-lb-img {
+  aspect-ratio: 4 / 5;
+  background: var(--bg);
+  padding: 18px;
+}
+
+/* Social */
+[data-brand="niva"] .nv-social {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+
+[data-brand="niva"] .social-grid-stagger {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+  margin-top: 44px;
+}
+
+[data-brand="niva"] .social-item-reel,
+[data-brand="niva"] .social-item-post {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  color: inherit;
+}
+
+[data-brand="niva"] .social-media-reel {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  border-radius: 999px 999px 8px 8px;
+  overflow: hidden;
+  background: var(--surface);
+  padding: 24px 16px 80px;
+}
+
+[data-brand="niva"] .social-media-post {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 18px;
+}
+
+[data-brand="niva"] .social-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(to top, rgba(50, 43, 37, 0.8), rgba(50, 43, 37, 0.08) 55%, rgba(50, 43, 37, 0.22));
+  color: #f8f4ec;
+}
+
+[data-brand="niva"] .social-play {
+  align-self: flex-end;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(183, 103, 74, 0.88);
+  color: #f8f4ec;
+  display: grid;
+  place-items: center;
+}
+
+[data-brand="niva"] .social-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+[data-brand="niva"] .social-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+/* ==========================================================================
+   NIVA OBJECTS — MINIMALIST WARM-STONE MONOGRAPH FOOTER
+   ========================================================================== */
+
+[data-brand="niva"] .nv-mono-footer {
+  position: relative;
+  z-index: 96;
+  background: #1e1b18;
+  color: var(--bg);
+  padding: clamp(64px, 9vw, 112px) clamp(20px, 4vw, 56px) 40px;
+  border-top: 1px solid rgba(217, 198, 173, 0.22);
+}
+
+[data-brand="niva"] .nv-mono-footer__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: end;
+  padding-bottom: clamp(44px, 6vw, 68px);
+  border-bottom: 1px solid rgba(217, 198, 173, 0.16);
+}
+
+[data-brand="niva"] .nv-mono-footer__kicker {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+[data-brand="niva"] .nv-mono-footer__statement {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  line-height: 1.06;
+  max-width: 16ch;
+  margin-bottom: 28px;
+}
+
+[data-brand="niva"] .nv-mono-footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+[data-brand="niva"] .nv-mono-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 26px;
+  background: var(--bg);
+  color: #1e1b18;
+  text-decoration: none;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+[data-brand="niva"] .nv-mono-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+[data-brand="niva"] .nv-mono-ghost {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(245, 240, 232, 0.78);
+  border-bottom: 1px solid rgba(217, 198, 173, 0.35);
+}
+
+[data-brand="niva"] .nv-mono-ghost:hover {
+  color: var(--sand);
+  border-color: var(--sand);
+}
+
+[data-brand="niva"] .nv-mono-footer__gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+[data-brand="niva"] .nv-mono-thumb {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: rgba(245, 240, 232, 0.78);
+  font-size: 0.72rem;
+  transition: color 0.2s ease, transform 0.25s ease;
+}
+
+[data-brand="niva"] .nv-mono-thumb:hover {
+  color: var(--bg);
+  transform: translateY(-3px);
+}
+
+[data-brand="niva"] .nv-mono-thumb__frame {
+  aspect-ratio: 1 / 1;
+  background: rgba(232, 216, 195, 0.1);
+  border: 1px solid rgba(217, 198, 173, 0.16);
+  padding: 12px;
+  overflow: hidden;
+}
+
+[data-brand="niva"] .nv-mono-thumb__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+[data-brand="niva"] .nv-mono-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+  padding: clamp(36px, 5vw, 56px) 0;
+  border-bottom: 1px solid rgba(217, 198, 173, 0.16);
+}
+
+[data-brand="niva"] .nv-mono-col-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 16px;
+}
+
+[data-brand="niva"] .nv-mono-col-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-brand="niva"] .nv-mono-col-links a {
+  text-decoration: none;
+  font-size: 0.88rem;
+  color: rgba(245, 240, 232, 0.78);
+  width: fit-content;
+  transition: color 0.2s ease;
+}
+
+[data-brand="niva"] .nv-mono-col-links a:hover {
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-mono-col-note {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: rgba(245, 240, 232, 0.6);
+  margin-bottom: 16px;
+}
+
+[data-brand="niva"] .nv-mono-top-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--sand);
+  border-bottom: 1px solid rgba(217, 198, 173, 0.4);
+}
+
+[data-brand="niva"] .nv-mono-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 28px;
+  font-size: 0.8rem;
+  color: rgba(245, 240, 232, 0.62);
+}
+
+@media (max-width: 960px) {
+  [data-brand="niva"] .nv-mono-footer {
+    padding-right: 0;
+  }
+
+  [data-brand="niva"] .nv-mono-footer__top,
+  [data-brand="niva"] .nv-mono-footer__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ==========================================================================
+   NIVA OBJECTS — SCULPTURAL 3-ALCOVE GALLERY FOOTER
+   ========================================================================== */
+
+[data-brand="niva"] .nv-alcove-footer {
+  background: var(--surface);
+  color: var(--ink);
+  padding: clamp(56px, 8vw, 96px) 0 36px;
+  border-top: 1px solid var(--border);
+}
+
+[data-brand="niva"] .nv-alcove-kicker {
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+
+[data-brand="niva"] .nv-alcove-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 28px);
+  align-items: end;
+}
+
+[data-brand="niva"] .nv-alcove {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(44px, 5vw, 68px) clamp(24px, 3vw, 40px) clamp(32px, 4vw, 48px);
+  border-radius: 999px 999px 10px 10px;
+  min-height: 360px;
+  justify-content: space-between;
+}
+
+[data-brand="niva"] .nv-alcove--ivory {
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+}
+
+[data-brand="niva"] .nv-alcove--terracotta {
+  background: var(--accent);
+  color: var(--bg);
+  min-height: 430px;
+}
+
+[data-brand="niva"] .nv-alcove--charcoal {
+  background: var(--primary);
+  color: var(--bg);
+}
+
+[data-brand="niva"] .nv-alcove-logo {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+}
+
+[data-brand="niva"] .nv-alcove-note {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  max-width: 26ch;
+  color: var(--ink-soft);
+}
+
+[data-brand="niva"] .nv-alcove-back {
+  text-decoration: none;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+[data-brand="niva"] .nv-alcove-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+[data-brand="niva"] .nv-alcove-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+[data-brand="niva"] .nv-alcove-links a {
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: inherit;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+[data-brand="niva"] .nv-alcove-links a:hover {
+  opacity: 0.72;
+  transform: translateY(-2px);
+}
+
+[data-brand="niva"] .nv-alcove-signoff {
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
+[data-brand="niva"] .nv-alcove-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 240, 232, 0.42);
+  color: var(--bg);
+  text-decoration: none;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+[data-brand="niva"] .nv-alcove-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  [data-brand="niva"] .nv-alcove-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  [data-brand="niva"] .nv-alcove,
+  [data-brand="niva"] .nv-alcove--terracotta {
+    min-height: auto;
+    padding: 40px 24px 32px;
+  }
+}
+
+/* ==========================================================================
+   NIVA OBJECTS — CREATIVE ARCHITECTURAL ARCH FOOTER
+   ========================================================================== */
+
+[data-brand="niva"] .nv-creative-footer {
+  position: relative;
+  background: var(--primary);
+  color: var(--bg);
+  padding: clamp(72px, 10vw, 120px) 0 40px;
+  overflow: hidden;
+}
+
+[data-brand="niva"] .nv-footer-arches {
+  position: absolute;
+  right: -20px;
+  bottom: 36px;
+  width: min(44vw, 420px);
+  height: auto;
+  pointer-events: none;
+}
+
+[data-brand="niva"] .nv-creative-footer__inner {
+  position: relative;
+  z-index: 2;
+}
+
+[data-brand="niva"] .nv-creative-footer__top {
+  margin-bottom: 48px;
+}
+
+[data-brand="niva"] .nv-creative-footer__closing {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  line-height: 1.08;
+  max-width: 20ch;
+  color: var(--bg);
+}
+
+[data-brand="niva"] .nv-creative-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(217, 198, 173, 0.22);
+}
+
+[data-brand="niva"] .nv-footer-col-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 14px;
+}
+
+[data-brand="niva"] .nv-footer-col-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-brand="niva"] .nv-footer-col-links a {
+  text-decoration: none;
+  font-size: 0.92rem;
+  color: rgba(245, 240, 232, 0.84);
+  width: fit-content;
+  transition: color 0.2s ease;
+}
+
+[data-brand="niva"] .nv-footer-col-links a:hover {
+  color: var(--accent);
+}
+
+[data-brand="niva"] .nv-oversized-wordmark {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(3rem, 11.2vw, 10rem);
+  line-height: 0.88;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: rgba(217, 198, 173, 0.14);
+  margin: 30px 0 24px;
+  user-select: none;
+}
+
+[data-brand="niva"] .nv-creative-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: rgba(245, 240, 232, 0.62);
+}
+
+@media (max-width: 980px) {
+  [data-brand="niva"] .nv-creative-footer__cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Footer */
+[data-brand="niva"] .nv-footer {
+  background: #322b25;
+  color: #f8f4ec;
+  padding: clamp(56px, 7vw, 88px) 0 40px;
+}
+
+[data-brand="niva"] .nv-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(248, 244, 236, 0.16);
+}
+
+[data-brand="niva"] .nv-footer__brand {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: 0.14em;
+}
+
+[data-brand="niva"] .nv-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+[data-brand="niva"] .nv-footer__links a {
+  text-decoration: none;
+  font-size: 0.88rem;
+  color: rgba(248, 244, 236, 0.84);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+[data-brand="niva"] .nv-footer__links a:hover {
+  color: #e6a991;
+}
+
+@media (max-width: 980px) {
+  [data-brand="niva"] .nv-hero__grid,
+  [data-brand="niva"] .nv-phil-grid,
+  [data-brand="niva"] .nv-object-row,
+  [data-brand="niva"] .nv-mat-grid,
+  [data-brand="niva"] .nv-real-space,
+  [data-brand="niva"] .nv-lb-grid,
+  [data-brand="niva"] .social-grid-stagger {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  [data-brand="niva"] .nv-object-row:nth-child(even) .nv-object-row__media {
+    order: initial;
+  }
+
+  [data-brand="niva"] .nv-space-item:nth-child(n) {
+    grid-column: span 12;
+    margin-top: 0;
+  }
+
+  [data-brand="niva"] .nv-hero__arch {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  [data-brand="niva"] .nv-nav,
+  [data-brand="niva"] .nv-header__cta,
+  [data-brand="niva"] .nv-back {
+    display: none;
+  }
+
+  [data-brand="niva"] .nv-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  [data-brand="niva"] .nv-mono-top {
+    padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 12px;
+  }
+
+  [data-brand="niva"] .nv-mono-logo img {
+    height: 36px;
+  }
+
+  [data-brand="niva"] .nv-mono-menu-orb {
+    width: 54px;
+    height: 54px;
+  }
+
+  [data-brand="niva"] .nv-hero {
+    padding: calc(env(safe-area-inset-top, 0px) + 106px) 0 48px !important;
+  }
+
+  [data-brand="niva"] .nv-hero__title {
+    font-size: clamp(2.35rem, 11vw, 3.2rem);
+  }
+
+  [data-brand="niva"] .nv-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  [data-brand="niva"] .nv-hero__actions .nv-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  [data-brand="niva"] .nv-hero__actions .nv-btn-text {
+    justify-content: center;
+  }
+
+  [data-brand="niva"] .nv-hero__arch {
+    max-width: 340px;
+    margin-inline: auto;
+  }
+
+  [data-brand="niva"] .nv-object-row__btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  [data-brand="niva"] .nv-mono-footer {
+    padding: 52px 0 calc(env(safe-area-inset-bottom, 0px) + 32px);
+  }
+
+  [data-brand="niva"] .nv-mono-footer__gallery {
+    gap: 10px;
+  }
+
+  [data-brand="niva"] .nv-mono-footer__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  [data-brand="niva"] .nv-mono-btn {
+    justify-content: center;
+    min-height: 48px;
+  }
+}

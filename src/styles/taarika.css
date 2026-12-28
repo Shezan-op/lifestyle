@@ -1,0 +1,1566 @@
+/* ==========================================================================
+   ROUTE 02: TAARIKA LOOM — Contemporary Indian Ethnic Fashion
+   Logo-Matched Palette:
+     Primary Burgundy #581B2A | Deep Wine #3F111F | Antique Gold #B18A42
+     Warm Champagne #D6BD88 | Ivory #F5EFE3 | Dark Brown #30231F
+   Typography: Cormorant Garamond + DM Sans
+   ========================================================================== */
+
+[data-brand="taarika"] {
+  --bg: #f5efe3;
+  --surface: #ece3d3;
+  --ink: #30231f;
+  --ink-soft: #4e3b35;
+  --muted: #6a544c;
+  --primary: #581b2a;
+  --primary-dark: #3f111f;
+  --on-primary: #f5efe3;
+  --accent: #b18a42;
+  --rose: #d6bd88;
+  --border: rgba(88, 27, 42, 0.16);
+  --border-strong: rgba(177, 138, 66, 0.55);
+  --placeholder-base-1: #efe4d2;
+  --placeholder-base-2: #decab2;
+  --placeholder-a: rgba(88, 27, 42, 0.22);
+  --placeholder-b: rgba(177, 138, 66, 0.26);
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   TAARIKA LOOM — FLOATING ARCH-TAB ATELIER MASTHEAD NAV
+   ========================================================================== */
+
+[data-brand="taarika"] .tl-atelier-nav {
+  position: sticky;
+  top: 0;
+  z-index: 95;
+  background: rgba(245, 239, 227, 0.94);
+  backdrop-filter: blur(12px);
+  padding: 0 0 10px;
+}
+
+[data-brand="taarika"] .tl-atelier-nav__rule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  height: 1px;
+  border-bottom: 1px dashed var(--border-strong);
+  pointer-events: none;
+}
+
+[data-brand="taarika"] .tl-atelier-nav__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  min-height: 74px;
+}
+
+[data-brand="taarika"] .tl-atelier-nav__side {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+[data-brand="taarika"] .tl-atelier-nav__side--right {
+  justify-content: flex-end;
+}
+
+[data-brand="taarika"] .tl-atelier-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+[data-brand="taarika"] .tl-atelier-back:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-atelier-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+[data-brand="taarika"] .tl-atelier-links a {
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--ink);
+  white-space: nowrap;
+  position: relative;
+  padding: 8px 0;
+}
+
+[data-brand="taarika"] .tl-atelier-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+
+[data-brand="taarika"] .tl-atelier-links a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Centered crest logo dipped inside a delicate antique-gold arch tab */
+[data-brand="taarika"] .tl-atelier-arch-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px 14px;
+  background: var(--bg);
+  border: 1px solid var(--accent);
+  border-top: 0;
+  border-radius: 0 0 999px 999px;
+  box-shadow: 0 10px 24px rgba(88, 27, 42, 0.09);
+  margin-bottom: -18px;
+  position: relative;
+  z-index: 3;
+}
+
+[data-brand="taarika"] .tl-atelier-arch-logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+[data-brand="taarika"] .tl-atelier-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  background: var(--primary);
+  color: var(--on-primary);
+  text-decoration: none;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+[data-brand="taarika"] .tl-atelier-cta__dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+[data-brand="taarika"] .tl-atelier-mobile-btn {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--primary);
+}
+
+@media (max-width: 980px) {
+  [data-brand="taarika"] .tl-atelier-nav__inner {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  [data-brand="taarika"] .tl-atelier-nav__side {
+    display: none;
+  }
+
+  [data-brand="taarika"] .tl-atelier-arch-logo {
+    margin-bottom: 0;
+    border-radius: 0 0 24px 24px;
+    padding: 8px 18px;
+  }
+
+  [data-brand="taarika"] .tl-atelier-mobile-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Header */
+[data-brand="taarika"] .tl-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: rgba(243, 235, 221, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px dashed var(--border-strong);
+}
+
+[data-brand="taarika"] .tl-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 78px;
+}
+
+[data-brand="taarika"] .tl-header__left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+[data-brand="taarika"] .tl-back-link {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  white-space: nowrap;
+  padding-right: 16px;
+  border-right: 1px solid var(--border);
+}
+
+[data-brand="taarika"] .tl-back-link:hover {
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-logo {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+  letter-spacing: 0.18em;
+  color: var(--primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+[data-brand="taarika"] .tl-nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+[data-brand="taarika"] .tl-nav a {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--ink);
+  white-space: nowrap;
+  position: relative;
+  padding: 8px 0;
+}
+
+[data-brand="taarika"] .tl-nav a:hover {
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 24px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.76rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--primary);
+  white-space: nowrap;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+[data-brand="taarika"] .tl-btn:hover {
+  background: transparent;
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--primary);
+  border-bottom: 1px solid var(--accent);
+  white-space: nowrap;
+}
+
+[data-brand="taarika"] .tl-menu-btn {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  color: var(--primary);
+}
+
+/* Hero — Asymmetric Arch Split */
+[data-brand="taarika"] .tl-hero {
+  position: relative;
+  padding: clamp(44px, 6vw, 88px) 0 clamp(68px, 9vw, 128px);
+  overflow: hidden;
+}
+
+[data-brand="taarika"] .tl-hero__stitch {
+  position: absolute;
+  top: 50%;
+  left: -4%;
+  width: 108%;
+  height: auto;
+  color: var(--accent);
+  opacity: 0.45;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+[data-brand="taarika"] .tl-hero__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: center;
+}
+
+[data-brand="taarika"] .tl-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+[data-brand="taarika"] .tl-hero__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(3rem, 6.2vw, 5.7rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+[data-brand="taarika"] .tl-hero__subcopy {
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  max-width: 40ch;
+  margin-bottom: 34px;
+}
+
+[data-brand="taarika"] .tl-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+[data-brand="taarika"] .tl-hero__arch-wrap {
+  position: relative;
+  max-width: 560px;
+  margin-left: auto;
+  width: 100%;
+}
+
+[data-brand="taarika"] .tl-hero__arch-frame {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 6px 6px;
+  overflow: hidden;
+  border: 1px solid rgba(101, 36, 59, 0.22);
+}
+
+[data-brand="taarika"] .tl-hero__arch-outline {
+  position: absolute;
+  inset: -14px -14px 18px 18px;
+  border: 1px dashed var(--accent);
+  border-radius: 999px 999px 6px 6px;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   TAARIKA LOOM — 6-PRODUCT INTERACTIVE DEPTH CAROUSEL HERO
+   ========================================================================== */
+
+[data-brand="taarika"] .tl-carousel-hero {
+  position: relative;
+  padding: clamp(20px, 2.5vw, 34px) 0 clamp(28px, 3.5vw, 44px);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(177, 138, 66, 0.11), transparent 62%),
+    var(--bg);
+}
+
+[data-brand="taarika"] .tl-carousel-hero__stitch {
+  position: absolute;
+  top: 46%;
+  left: -4%;
+  width: 108%;
+  height: auto;
+  color: var(--accent);
+  opacity: 0.42;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+[data-brand="taarika"] .tl-carousel-hero__inner {
+  position: relative;
+  z-index: 2;
+}
+
+[data-brand="taarika"] .tl-carousel-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: clamp(18px, 3vw, 30px);
+}
+
+[data-brand="taarika"] .tl-carousel-headline {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 4.1vw, 3.45rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+  margin-top: 6px;
+}
+
+[data-brand="taarika"] .tl-carousel-topbar__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+[data-brand="taarika"] .tl-carousel-counter {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-carousel-icon-btn {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--primary);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+[data-brand="taarika"] .tl-carousel-icon-btn:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+/* Main interactive stage + right info panel (hidden in overview so grid stays compact!) */
+[data-brand="taarika"] .tl-carousel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  align-items: center;
+}
+
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-carousel-layout {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+
+[data-brand="taarika"] .tl-carousel-stage {
+  position: relative;
+  width: 100%;
+  height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-brand="taarika"] .tl-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(240px, 24vw, 340px);
+  aspect-ratio: 2 / 3;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-origin: center center;
+  transition:
+    transform 0.78s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.68s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.68s ease;
+  will-change: transform, opacity;
+}
+
+/* Depth Carousel Overview Positions */
+[data-brand="taarika"] .tl-slide--center {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  z-index: 6;
+  filter: none;
+}
+
+[data-brand="taarika"] .tl-slide--inner-left {
+  transform: translate(calc(-50% - clamp(175px, 19vw, 285px)), -50%) scale(0.76);
+  opacity: 0.86;
+  z-index: 4;
+}
+
+[data-brand="taarika"] .tl-slide--inner-right {
+  transform: translate(calc(-50% + clamp(175px, 19vw, 285px)), -50%) scale(0.76);
+  opacity: 0.86;
+  z-index: 4;
+}
+
+[data-brand="taarika"] .tl-slide--outer-left {
+  transform: translate(calc(-50% - clamp(300px, 34vw, 510px)), -50%) scale(0.56);
+  opacity: 0.56;
+  z-index: 2;
+}
+
+[data-brand="taarika"] .tl-slide--outer-right {
+  transform: translate(calc(-50% + clamp(300px, 34vw, 510px)), -50%) scale(0.56);
+  opacity: 0.56;
+  z-index: 2;
+}
+
+[data-brand="taarika"] .tl-slide--back {
+  transform: translate(-50%, -50%) scale(0.42);
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Showcase Mode — selected look glides to prominence, siblings tuck neatly left */
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--center {
+  transform: translate(-34%, -50%) scale(0.98);
+  opacity: 1;
+  z-index: 6;
+}
+
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--inner-left {
+  transform: translate(calc(-50% - 210px), -50%) scale(0.68);
+  opacity: 0.65;
+  z-index: 4;
+}
+
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--outer-left {
+  transform: translate(calc(-50% - 315px), -50%) scale(0.5);
+  opacity: 0.36;
+  z-index: 2;
+}
+
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--inner-right,
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--outer-right {
+  transform: translate(calc(-50% - 140px), -50%) scale(0.48);
+  opacity: 0.22;
+  z-index: 1;
+}
+
+[data-brand="taarika"] .tl-slide__frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px 999px 8px 8px;
+  overflow: hidden;
+  border: 1px solid rgba(177, 138, 66, 0.45);
+  background: var(--surface);
+  box-shadow: 0 28px 64px rgba(63, 17, 31, 0.22);
+}
+
+[data-brand="taarika"] .tl-slide.is-active .tl-slide__frame {
+  border: 2px solid var(--accent);
+}
+
+[data-brand="taarika"] .tl-slide__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  padding: 12px 10px 0;
+  display: block;
+}
+
+[data-brand="taarika"] .tl-slide__tint {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(63, 17, 31, 0.8) 0%,
+    rgba(63, 17, 31, 0.08) 42%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+[data-brand="taarika"] .tl-slide__label {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 20px;
+  color: var(--bg);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+[data-brand="taarika"] .tl-slide__cat {
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+[data-brand="taarika"] .tl-slide__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+  line-height: 1.08;
+}
+
+[data-brand="taarika"] .tl-slide__hint {
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+/* Right Product Information Panel — display:none when closed so zero extra vertical space */
+[data-brand="taarika"] .tl-info-panel {
+  display: none;
+}
+
+[data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-info-panel {
+  display: block;
+  animation: eaScaleIn 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-brand="taarika"] .tl-info-panel__inner {
+  padding: clamp(24px, 3vw, 40px);
+  background: rgba(245, 239, 227, 0.94);
+  border: 1px solid rgba(177, 138, 66, 0.48);
+  border-top: 3px solid var(--primary);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-brand="taarika"] .tl-info-panel__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+[data-brand="taarika"] .tl-info-panel__num {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+[data-brand="taarika"] .tl-info-panel__cat {
+  color: var(--muted);
+}
+
+[data-brand="taarika"] .tl-info-panel__title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 2.8vw, 2.6rem);
+  line-height: 1.04;
+  color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-info-panel__desc {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+
+[data-brand="taarika"] .tl-info-panel__price {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+[data-brand="taarika"] .tl-info-panel__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-brand="taarika"] .tl-info-panel__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+[data-brand="taarika"] .tl-info-panel__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+[data-brand="taarika"] .tl-info-chip {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  background: transparent;
+  font-size: 0.8rem;
+  color: var(--ink);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+[data-brand="taarika"] .tl-info-chip.is-selected {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+[data-brand="taarika"] .tl-info-panel__fabric {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+[data-brand="taarika"] .tl-info-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  padding-top: 6px;
+}
+
+[data-brand="taarika"] .tl-info-panel__nav {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+/* Controls & thumbnail dots */
+[data-brand="taarika"] .tl-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: clamp(20px, 3vw, 32px);
+}
+
+[data-brand="taarika"] .tl-carousel-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--primary);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+[data-brand="taarika"] .tl-carousel-arrow:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+[data-brand="taarika"] .tl-carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px;
+}
+
+[data-brand="taarika"] .tl-carousel-dot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 0.56;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+[data-brand="taarika"] .tl-carousel-dot.is-active {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+[data-brand="taarika"] .tl-carousel-dot__thumb {
+  width: 42px;
+  height: 56px;
+  object-fit: contain;
+  background: var(--surface);
+  border-radius: 999px 999px 3px 3px;
+  border: 1.5px solid transparent;
+  padding: 2px;
+}
+
+[data-brand="taarika"] .tl-carousel-dot.is-active .tl-carousel-dot__thumb {
+  border-color: var(--accent);
+}
+
+[data-brand="taarika"] .tl-carousel-dot__bar {
+  width: 24px;
+  height: 2px;
+  background: var(--border);
+}
+
+[data-brand="taarika"] .tl-carousel-dot.is-active .tl-carousel-dot__bar {
+  background: var(--primary);
+}
+
+[data-brand="taarika"] .tl-carousel-caption {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+[data-brand="taarika"] .tl-inline-anchor {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+[data-brand="taarika"] .tl-mobile-info {
+  display: none;
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(245, 239, 227, 0.96);
+  border: 1px solid rgba(177, 138, 66, 0.45);
+  border-top: 3px solid var(--primary);
+}
+
+[data-brand="taarika"] .tl-mobile-info__title {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  color: var(--primary);
+  margin: 6px 0;
+}
+
+[data-brand="taarika"] .tl-mobile-info__price {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--primary-dark);
+  margin-bottom: 8px;
+}
+
+[data-brand="taarika"] .tl-mobile-info__desc {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 1080px) {
+  [data-brand="taarika"] .tl-slide--outer-left,
+  [data-brand="taarika"] .tl-slide--outer-right {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  [data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-carousel-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  [data-brand="taarika"] .tl-carousel-hero.is-showcase .tl-slide--center {
+    transform: translate(-50%, -50%) scale(0.98);
+  }
+}
+
+@media (max-width: 768px) {
+  [data-brand="taarika"] .tl-carousel-hero {
+    padding: 16px 0 32px;
+  }
+
+  [data-brand="taarika"] .tl-carousel-headline {
+    font-size: clamp(1.9rem, 8.5vw, 2.5rem);
+  }
+
+  [data-brand="taarika"] .tl-carousel-topbar {
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  [data-brand="taarika"] .tl-carousel-stage {
+    height: 360px;
+  }
+
+  [data-brand="taarika"] .tl-slide {
+    width: 224px;
+  }
+
+  [data-brand="taarika"] .tl-slide--inner-left,
+  [data-brand="taarika"] .tl-slide--inner-right,
+  [data-brand="taarika"] .tl-slide--outer-left,
+  [data-brand="taarika"] .tl-slide--outer-right {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  [data-brand="taarika"] .tl-info-panel {
+    display: none;
+  }
+
+  [data-brand="taarika"] .tl-mobile-info {
+    display: block;
+    padding: 18px;
+  }
+
+  [data-brand="taarika"] .tl-mobile-info .tl-btn {
+    min-height: 48px;
+  }
+
+  [data-brand="taarika"] .tl-carousel-controls {
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  [data-brand="taarika"] .tl-carousel-dots {
+    gap: 6px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+  }
+
+  [data-brand="taarika"] .tl-carousel-dot {
+    scroll-snap-align: center;
+    flex-shrink: 0;
+  }
+
+  [data-brand="taarika"] .tl-atelier-arch-logo img {
+    height: 32px;
+  }
+
+  [data-brand="taarika"] .tl-product-row__btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  [data-brand="taarika"] .tl-creative-footer {
+    padding: 52px 0 calc(env(safe-area-inset-bottom, 0px) + 32px);
+  }
+}
+
+/* Scalloped divider */
+[data-brand="taarika"] .tl-scallop-divider {
+  width: 100%;
+  height: 22px;
+  background-image: radial-gradient(circle at 16px 22px, transparent 12px, var(--surface) 13px);
+  background-size: 32px 22px;
+}
+
+/* Brand Introduction */
+[data-brand="taarika"] .tl-story {
+  padding: clamp(72px, 10vw, 136px) 0;
+  background: var(--surface);
+}
+
+[data-brand="taarika"] .tl-story__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(36px, 6vw, 88px);
+  align-items: center;
+}
+
+[data-brand="taarika"] .tl-story__media {
+  aspect-ratio: 3 / 4;
+  max-height: 620px;
+  width: 100%;
+  background: var(--bg);
+  padding: 12px;
+}
+
+[data-brand="taarika"] .tl-section-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.3rem, 4.4vw, 3.8rem);
+  line-height: 1.04;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+[data-brand="taarika"] .tl-story__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--ink-soft);
+  font-size: 1rem;
+  max-width: 46ch;
+}
+
+/* Collections — Varied Editorial Shapes */
+[data-brand="taarika"] .tl-collections {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+
+[data-brand="taarika"] .tl-collections__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+  align-items: end;
+  margin-top: clamp(36px, 5vw, 64px);
+}
+
+[data-brand="taarika"] .tl-col-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-decoration: none;
+}
+
+[data-brand="taarika"] .tl-col-item:nth-child(1) {
+  grid-column: span 4;
+}
+
+[data-brand="taarika"] .tl-col-item:nth-child(2) {
+  grid-column: span 3;
+  transform: translateY(-32px);
+}
+
+[data-brand="taarika"] .tl-col-item:nth-child(3) {
+  grid-column: span 3;
+}
+
+[data-brand="taarika"] .tl-col-item:nth-child(4) {
+  grid-column: span 2;
+  transform: translateY(-20px);
+}
+
+[data-brand="taarika"] .tl-col-item__img {
+  aspect-ratio: 2 / 3;
+  background: var(--surface);
+  padding: 10px 8px 0;
+}
+
+[data-brand="taarika"] .tl-col-item:hover .ea-media-frame img {
+  transform: scale(1.05);
+}
+
+[data-brand="taarika"] .tl-col-item__index {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+}
+
+[data-brand="taarika"] .tl-col-item__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  color: var(--primary);
+  line-height: 1.1;
+}
+
+[data-brand="taarika"] .tl-col-item__desc {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+/* Signature Products — Editorial Alternating Rows (No Bordered Cards) */
+[data-brand="taarika"] .tl-products {
+  padding: clamp(72px, 10vw, 136px) 0;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+[data-brand="taarika"] .tl-products .tl-section-title {
+  color: var(--on-primary);
+}
+
+[data-brand="taarika"] .tl-products .tl-eyebrow {
+  color: var(--accent);
+}
+
+[data-brand="taarika"] .tl-product-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(48px, 7vw, 96px) clamp(32px, 5vw, 72px);
+  margin-top: clamp(40px, 6vw, 72px);
+}
+
+[data-brand="taarika"] .tl-product-row {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+[data-brand="taarika"] .tl-product-row:nth-child(even) {
+  transform: translateY(56px);
+}
+
+[data-brand="taarika"] .tl-product-row__img {
+  aspect-ratio: 2 / 3;
+  border-radius: 999px 999px 4px 4px;
+  overflow: hidden;
+  border: 1px solid rgba(247, 239, 226, 0.28);
+  background: var(--bg);
+  padding: 12px 10px 0;
+}
+
+[data-brand="taarika"] .tl-product-row__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  border-bottom: 1px solid rgba(247, 239, 226, 0.2);
+  padding-bottom: 12px;
+}
+
+[data-brand="taarika"] .tl-product-row__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.2vw, 2rem);
+  color: var(--on-primary);
+}
+
+[data-brand="taarika"] .tl-product-row__price {
+  font-size: 1rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+[data-brand="taarika"] .tl-product-row__desc {
+  font-size: 0.94rem;
+  color: rgba(247, 239, 226, 0.8);
+  max-width: 44ch;
+}
+
+[data-brand="taarika"] .tl-product-row__footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+[data-brand="taarika"] .tl-product-row__variants {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+
+[data-brand="taarika"] .tl-product-row__btn {
+  min-height: 44px;
+  padding: 0 20px;
+  background: transparent;
+  color: var(--on-primary);
+  border: 1px solid rgba(247, 239, 226, 0.45);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+[data-brand="taarika"] .tl-product-row__btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #29211f;
+}
+
+/* Craft Story */
+[data-brand="taarika"] .tl-craft {
+  padding: clamp(96px, 12vw, 160px) 0 clamp(72px, 10vw, 128px);
+}
+
+[data-brand="taarika"] .tl-craft__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: clamp(36px, 5vw, 64px);
+}
+
+[data-brand="taarika"] .tl-craft__item:nth-child(2) {
+  padding-top: 40px;
+}
+
+[data-brand="taarika"] .tl-craft__img {
+  aspect-ratio: 1 / 1;
+  margin-bottom: 20px;
+  background: var(--surface);
+  padding: 16px;
+}
+
+[data-brand="taarika"] .tl-craft__item:hover .ea-media-frame img {
+  transform: scale(1.06);
+}
+
+[data-brand="taarika"] .tl-craft__title {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* Lookbook — Mixed Landscape + Portraits */
+[data-brand="taarika"] .tl-lookbook {
+  padding: clamp(64px, 9vw, 120px) 0;
+  background: var(--surface);
+}
+
+[data-brand="taarika"] .tl-lookbook__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr) minmax(0, 0.75fr);
+  gap: clamp(18px, 2.5vw, 32px);
+  margin-top: 40px;
+  align-items: start;
+}
+
+[data-brand="taarika"] .tl-lookbook__wide {
+  aspect-ratio: 4 / 3;
+  background: var(--bg);
+  padding: 12px;
+}
+
+[data-brand="taarika"] .tl-lookbook__portrait {
+  aspect-ratio: 2 / 3;
+  background: var(--bg);
+  padding: 10px;
+}
+
+[data-brand="taarika"] .tl-lookbook__portrait--offset {
+  margin-top: 44px;
+}
+
+[data-brand="taarika"] .tl-lookbook__cap {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* Social Showcase */
+[data-brand="taarika"] .tl-social {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+
+[data-brand="taarika"] .social-grid-stagger {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+  margin-top: 44px;
+}
+
+[data-brand="taarika"] .social-item-reel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  color: inherit;
+}
+
+[data-brand="taarika"] .social-item-reel:nth-child(2) {
+  transform: translateY(28px);
+}
+
+[data-brand="taarika"] .social-item-post {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  color: inherit;
+}
+
+[data-brand="taarika"] .social-item-post:nth-child(2) {
+  transform: translateY(-20px);
+}
+
+[data-brand="taarika"] .social-media-reel {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  border-radius: 999px 999px 4px 4px;
+  overflow: hidden;
+  background: var(--surface);
+  padding: 18px 12px 72px;
+}
+
+[data-brand="taarika"] .social-media-post {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 12px;
+}
+
+[data-brand="taarika"] .social-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(to top, rgba(41, 33, 31, 0.82), rgba(41, 33, 31, 0.08) 55%, rgba(41, 33, 31, 0.25));
+  color: #f7efe2;
+}
+
+[data-brand="taarika"] .social-play {
+  align-self: flex-end;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(247, 239, 226, 0.72);
+  display: grid;
+  place-items: center;
+  background: rgba(101, 36, 59, 0.6);
+}
+
+[data-brand="taarika"] .social-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+[data-brand="taarika"] .social-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.15;
+}
+
+/* ==========================================================================
+   TAARIKA LOOM — CREATIVE HERITAGE FOOTER
+   ========================================================================== */
+
+[data-brand="taarika"] .tl-creative-footer {
+  position: relative;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--bg);
+  padding: clamp(72px, 10vw, 120px) 0 40px;
+  border-top: 2px dashed var(--accent);
+  overflow: hidden;
+}
+
+[data-brand="taarika"] .tl-footer-crest {
+  position: absolute;
+  right: -30px;
+  top: 10px;
+  width: min(40vw, 380px);
+  height: auto;
+  color: var(--accent);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+[data-brand="taarika"] .tl-creative-footer__inner {
+  position: relative;
+  z-index: 2;
+}
+
+[data-brand="taarika"] .tl-creative-footer__top {
+  margin-bottom: 48px;
+}
+
+[data-brand="taarika"] .tl-creative-footer__closing {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  max-width: 18ch;
+  color: var(--bg);
+}
+
+[data-brand="taarika"] .tl-creative-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(214, 189, 136, 0.24);
+}
+
+[data-brand="taarika"] .tl-footer-col-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 14px;
+}
+
+[data-brand="taarika"] .tl-footer-col-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-brand="taarika"] .tl-footer-col-links a {
+  text-decoration: none;
+  font-size: 0.92rem;
+  color: rgba(245, 239, 227, 0.84);
+  width: fit-content;
+  transition: color 0.2s ease;
+}
+
+[data-brand="taarika"] .tl-footer-col-links a:hover {
+  color: var(--rose);
+}
+
+[data-brand="taarika"] .tl-oversized-wordmark {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(3.2rem, 11.5vw, 10.5rem);
+  line-height: 0.86;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: rgba(214, 189, 136, 0.16);
+  margin: 30px 0 24px;
+  user-select: none;
+}
+
+[data-brand="taarika"] .tl-creative-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: rgba(245, 239, 227, 0.65);
+}
+
+@media (max-width: 980px) {
+  [data-brand="taarika"] .tl-creative-footer__cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Footer */
+[data-brand="taarika"] .tl-footer {
+  background: #29211f;
+  color: #f3ebdd;
+  padding: clamp(56px, 7vw, 92px) 0 40px;
+  border-top: 3px solid var(--accent);
+}
+
+[data-brand="taarika"] .tl-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 36px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(243, 235, 221, 0.16);
+}
+
+[data-brand="taarika"] .tl-footer__brand {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  letter-spacing: 0.16em;
+  margin-bottom: 8px;
+}
+
+[data-brand="taarika"] .tl-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+[data-brand="taarika"] .tl-footer__links a {
+  text-decoration: none;
+  font-size: 0.88rem;
+  color: rgba(243, 235, 221, 0.84);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+[data-brand="taarika"] .tl-footer__links a:hover {
+  color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  [data-brand="taarika"] .tl-hero__grid,
+  [data-brand="taarika"] .tl-story__grid,
+  [data-brand="taarika"] .tl-product-list,
+  [data-brand="taarika"] .tl-craft__grid,
+  [data-brand="taarika"] .tl-lookbook__grid,
+  [data-brand="taarika"] .social-grid-stagger {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  [data-brand="taarika"] .tl-collections__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  [data-brand="taarika"] .tl-col-item:nth-child(n) {
+    grid-column: span 1;
+    transform: none;
+  }
+
+  [data-brand="taarika"] .tl-product-row:nth-child(even),
+  [data-brand="taarika"] .tl-craft__item:nth-child(2),
+  [data-brand="taarika"] .tl-lookbook__portrait--offset,
+  [data-brand="taarika"] .social-item-reel:nth-child(2),
+  [data-brand="taarika"] .social-item-post:nth-child(2) {
+    transform: none;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  [data-brand="taarika"] .tl-hero__arch-wrap {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  [data-brand="taarika"] .tl-nav,
+  [data-brand="taarika"] .tl-header__cta,
+  [data-brand="taarika"] .tl-back-link {
+    display: none;
+  }
+
+  [data-brand="taarika"] .tl-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  [data-brand="taarika"] .tl-collections__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
