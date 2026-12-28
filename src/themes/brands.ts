@@ -26,7 +26,7 @@ export interface BrandThemeConfig {
 export const taarikaTheme: BrandThemeConfig = {
   id: "taarika",
   name: "TAARIKA LOOM",
-  logoPath: "/media/taarika-loom/taarika-loom-logo.png",
+  logoPath: "/media/taarika-loom/taarika-loom-logo.webp",
   colors: {
     primary: "#581B2A",
     primaryDark: "#3F111F",
@@ -51,7 +51,7 @@ export const taarikaTheme: BrandThemeConfig = {
 export const ovelleTheme: BrandThemeConfig = {
   id: "ovelle",
   name: "OVELLE SKIN",
-  logoPath: "/media/ovelle-skin/ovelle-logo.png",
+  logoPath: "/media/ovelle-skin/ovelle-logo.webp",
   colors: {
     primary: "#073B2C",
     primaryDark: "#052F24",
@@ -76,7 +76,7 @@ export const ovelleTheme: BrandThemeConfig = {
 export const roveoTheme: BrandThemeConfig = {
   id: "roveo",
   name: "ROVEO",
-  logoPath: "/media/roveo/roveo-logo.png",
+  logoPath: "/media/roveo/roveo-logo.webp",
   colors: {
     primary: "#111111",
     primaryDark: "#080808",
@@ -101,7 +101,7 @@ export const roveoTheme: BrandThemeConfig = {
 export const nivaTheme: BrandThemeConfig = {
   id: "niva",
   name: "NIVA OBJECTS",
-  logoPath: "/media/niva-objects/niva-logo.png",
+  logoPath: "/media/niva-objects/niva-logo.webp",
   colors: {
     primary: "#24221F",
     primaryDark: "#191715",

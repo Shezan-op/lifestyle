@@ -222,14 +222,14 @@ export function RoveoPageClient() {
 
             <div className="rv-lb-grid">
               <EditorialImage
-                src="/media/roveo/retro-running-sneakers.png"
+                src="/media/roveo/retro-running-sneakers.webp"
                 alt="Roveo retro running sneakers campaign view"
                 className="rv-lb-main"
                 placeholderEyebrow="LOOKBOOK 01"
                 placeholderLabel="Retro Runner"
               />
               <EditorialImage
-                src="/media/roveo/casual=sneakers-green.png"
+                src="/media/roveo/casual=sneakers-green.webp"
                 alt="Roveo green casual sneakers"
                 className="rv-lb-side"
                 placeholderEyebrow="LOOKBOOK 02"

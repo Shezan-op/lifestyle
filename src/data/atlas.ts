@@ -16,19 +16,19 @@ export const atlasNav: NavLinkItem[] = [
 
 export const atlasHeroMedia = {
   fashion: {
-    src: "/media/taarika-loom/female-bridal-lehenga.png",
+    src: "/media/taarika-loom/female-bridal-lehenga.webp",
     alt: "Contemporary Indian bridal lehenga representing Taarika Loom",
   },
   skincare: {
-    src: "/media/ovelle-skin/vitamin-c-serum.png",
+    src: "/media/ovelle-skin/vitamin-c-serum.webp",
     alt: "Minimalist Vitamin C Serum bottle representing Ovelle Skin",
   },
   footwear: {
-    src: "/media/roveo/white-sneakers.png",
+    src: "/media/roveo/white-sneakers.webp",
     alt: "Crisp white low-top sneakers representing Roveo",
   },
   interiors: {
-    src: "/media/niva-objects/vase.png",
+    src: "/media/niva-objects/vase.webp",
     alt: "Sculptural ceramic vase representing Niva Objects",
   },
 };
@@ -43,8 +43,8 @@ export const atlasGateways: AtlasGatewayItem[] = [
     philosophy:
       "Women's and men's Indian craftwear—bridal lehengas, silk sarees, anarkalis, sherwanis and tailored kurtas.",
     route: "/taarika-loom",
-    image: "/media/taarika-loom/female-anarkali.png",
-    secondaryImage: "/media/taarika-loom/male-sherwani.png",
+    image: "/media/taarika-loom/female-anarkali.webp",
+    secondaryImage: "/media/taarika-loom/male-sherwani.webp",
     imageAlt: "Taarika Loom women's festive anarkali",
     secondaryImageAlt: "Taarika Loom men's ceremonial sherwani",
     accentHex: "#65243B",
@@ -59,8 +59,8 @@ export const atlasGateways: AtlasGatewayItem[] = [
     philosophy:
       "Calm, uncomplicated daily skin and hair essentials presented with clarity and honest descriptions.",
     route: "/ovelle-skin",
-    image: "/media/ovelle-skin/face-cleanser.png",
-    secondaryImage: "/media/ovelle-skin/vitamin-c-serum.png",
+    image: "/media/ovelle-skin/face-cleanser.webp",
+    secondaryImage: "/media/ovelle-skin/vitamin-c-serum.webp",
     imageAlt: "Ovelle Skin gentle daily face cleanser",
     secondaryImageAlt: "Ovelle Skin Vitamin C Serum bottle",
     accentHex: "#455B4A",
@@ -75,8 +75,8 @@ export const atlasGateways: AtlasGatewayItem[] = [
     philosophy:
       "Expressive everyday sneakers, retro runners and chunky performance silhouettes built for shifting daily rhythms.",
     route: "/roveo",
-    image: "/media/roveo/chunky-performance-sneakers.png",
-    secondaryImage: "/media/roveo/retro-running-sneakers.png",
+    image: "/media/roveo/chunky-performance-sneakers.webp",
+    secondaryImage: "/media/roveo/retro-running-sneakers.webp",
     imageAlt: "Roveo chunky performance sneakers",
     secondaryImageAlt: "Roveo retro running sneakers",
     accentHex: "#3859A5",
@@ -91,8 +91,8 @@ export const atlasGateways: AtlasGatewayItem[] = [
     philosophy:
       "Tactile ceramics, stone bowls, candle holders, lamps and quiet minimal objects for lived-in sanctuaries.",
     route: "/niva-objects",
-    image: "/media/niva-objects/table-lamp.png",
-    secondaryImage: "/media/niva-objects/stone-bowl.png",
+    image: "/media/niva-objects/table-lamp.webp",
+    secondaryImage: "/media/niva-objects/stone-bowl.webp",
     imageAlt: "Niva Objects sculptural table lamp",
     secondaryImageAlt: "Niva Objects carved stone bowl",
     accentHex: "#B7674A",

@@ -220,7 +220,7 @@ export function NivaPageClient() {
             <div className="nv-lb-grid">
               <div className="nv-lb-item">
                 <EditorialImage
-                  src="/media/niva-objects/vase.png"
+                  src="/media/niva-objects/vase.webp"
                   alt="Arc One Ceramic Vase"
                   className="nv-lb-img"
                   placeholderEyebrow="STUDY 01"
@@ -229,7 +229,7 @@ export function NivaPageClient() {
               </div>
               <div className="nv-lb-item">
                 <EditorialImage
-                  src="/media/niva-objects/candle-holder.png"
+                  src="/media/niva-objects/candle-holder.webp"
                   alt="Ember Ceramic Candle Holder"
                   className="nv-lb-img"
                   placeholderEyebrow="STUDY 02"
@@ -238,7 +238,7 @@ export function NivaPageClient() {
               </div>
               <div className="nv-lb-item">
                 <EditorialImage
-                  src="/media/niva-objects/table-lamp.png"
+                  src="/media/niva-objects/table-lamp.webp"
                   alt="Solis Sculptural Table Lamp"
                   className="nv-lb-img"
                   placeholderEyebrow="STUDY 03"
