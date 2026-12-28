@@ -3,6 +3,15 @@
    All brand-specific tokens & layouts live strictly inside [data-brand="..."]
    ========================================================================== */
 
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-dm-sans: "DM Sans", system-ui, sans-serif;
+  --font-manrope: "Manrope", system-ui, sans-serif;
+  --font-barlow-condensed: "Barlow Condensed", system-ui, sans-serif;
+  --font-space-grotesk: "Space Grotesk", system-ui, sans-serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
+}
+
 *,
 *::before,
 *::after {

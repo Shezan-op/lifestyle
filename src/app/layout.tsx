@@ -1,13 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Barlow_Condensed,
-  Cormorant_Garamond,
-  DM_Sans,
-  Fraunces,
-  Manrope,
-  Playfair_Display,
-  Space_Grotesk,
-} from "next/font/google";
 
 import "@/styles/global.css";
 import "@/styles/atlas.css";
@@ -15,48 +6,6 @@ import "@/styles/taarika.css";
 import "@/styles/ovelle.css";
 import "@/styles/roveo.css";
 import "@/styles/niva.css";
-
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-cormorant",
-});
-
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-dm-sans",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-fraunces",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-manrope",
-});
-
-const barlowCondensed = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  variable: "--font-barlow-condensed",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-space-grotesk",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-playfair",
-});
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -70,23 +19,32 @@ export const metadata: Metadata = {
     "A curated collection of four distinct lifestyle brands, identities and digital experiences: Taarika Loom, Ovelle Skin, Roveo, and Niva Objects.",
 };
 
+const GOOGLE_FONTS_HREF =
+  "https://fonts.googleapis.com/css2?" +
+  "family=Barlow+Condensed:wght@600;700;800&" +
+  "family=Cormorant+Garamond:wght@400;500;600;700&" +
+  "family=DM+Sans:wght@400;500;600;700&" +
+  "family=Manrope:wght@400;500;600;700&" +
+  "family=Playfair+Display:wght@400;500;600;700&" +
+  "family=Space+Grotesk:wght@400;500;600;700&" +
+  "display=swap";
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const fontVars = [
-    cormorant.variable,
-    dmSans.variable,
-    fraunces.variable,
-    manrope.variable,
-    barlowCondensed.variable,
-    spaceGrotesk.variable,
-    playfair.variable,
-  ].join(" ");
-
   return (
-    <html lang="en" className={fontVars}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link rel="stylesheet" href={GOOGLE_FONTS_HREF} />
+      </head>
       <body>
         <a href="#main-content" className="skip-link">
           Skip to main content
