@@ -6,6 +6,10 @@ import "@/styles/taarika.css";
 import "@/styles/ovelle.css";
 import "@/styles/roveo.css";
 import "@/styles/niva.css";
+import "@/styles/concepts.css";
+import "@/styles/transitions.css";
+import { BrandTransitionProvider } from "@/components/transitions/BrandTransitionProvider";
+import { LenisProvider } from "@/components/common/LenisProvider";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -49,7 +53,9 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        {children}
+        <LenisProvider>
+          <BrandTransitionProvider>{children}</BrandTransitionProvider>
+        </LenisProvider>
       </body>
     </html>
   );

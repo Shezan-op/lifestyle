@@ -21,6 +21,8 @@ import { ExpandedProductDetails } from "@/components/ovelle/ExpandedProductDetai
 import { OvelleReviewsSlider } from "@/components/ovelle/OvelleReviewsSlider";
 import { OvelleNewsletter } from "@/components/ovelle/OvelleNewsletter";
 import { OvelleCreativeFooter } from "@/components/ovelle/OvelleCreativeFooter";
+import { BrandConceptsShowcase } from "@/components/concepts/BrandConceptsShowcase";
+import { brandConcepts } from "@/data/concepts";
 import { SocialShowcase } from "@/components/social/SocialShowcase";
 import { OvelleWaveDivider } from "@/components/brand/BrandMotifs";
 
@@ -225,6 +227,9 @@ export function OvellePageClient() {
 
         {/* SECTION 10: NEWSLETTER / COMMUNITY */}
         <OvelleNewsletter />
+
+        {/* BRAND GROWTH CONCEPTS */}
+        <BrandConceptsShowcase config={brandConcepts.ovelle} />
       </main>
 
       {/* SECTION 11: CREATIVE FOOTER */}

@@ -9,11 +9,15 @@ import {
 } from "@/data/atlas";
 import { AtlasNav } from "@/components/portfolio/AtlasNav";
 import { AtlasCreativeFooter } from "@/components/portfolio/AtlasCreativeFooter";
+import { BrandConceptsShowcase } from "@/components/concepts/BrandConceptsShowcase";
+import { brandConcepts } from "@/data/concepts";
 import { EditorialImage } from "@/components/common/EditorialImage";
 import { Reveal } from "@/components/common/Reveal";
 import { ArrowRightIcon } from "@/components/brand/BrandMotifs";
+import { useBrandTransition } from "@/components/transitions/BrandTransitionProvider";
 
 export function AtlasPageClient() {
+  const { navigateToBrand } = useBrandTransition();
   return (
     <div data-brand="atlas">
       <AtlasNav />
@@ -129,6 +133,7 @@ export function AtlasPageClient() {
                       href={brand.route}
                       className={`atlas-gateway atlas-gateway--${brand.variant} ${isReverse ? "atlas-gateway--reverse" : ""}`}
                       style={{ ["--gateway-accent" as string]: brand.accentHex }}
+                      onClick={(e) => navigateToBrand(brand.route, e)}
                     >
                       <div className="atlas-gateway__visual">
                         {brand.variant === "ovelle" && (
@@ -228,6 +233,8 @@ export function AtlasPageClient() {
             </Reveal>
           </div>
         </section>
+        {/* BRAND GROWTH CONCEPTS (Extracted from reference chapters 01–06) */}
+        <BrandConceptsShowcase config={brandConcepts.atlas} />
       </main>
 
       {/* SECTION 6: CREATIVE CARTOGRAPHIC FOOTER */}

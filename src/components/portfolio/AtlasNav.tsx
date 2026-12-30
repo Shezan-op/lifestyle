@@ -4,9 +4,11 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { atlasGateways, atlasMeta, atlasNav } from "@/data/atlas";
 import { ArrowRightIcon, MenuIcon } from "@/components/brand/BrandMotifs";
+import { useBrandTransition } from "@/components/transitions/BrandTransitionProvider";
 
 export function AtlasNav() {
   const [open, setOpen] = useState(false);
+  const { navigateToBrand } = useBrandTransition();
 
   return (
     <>
@@ -46,6 +48,7 @@ export function AtlasNav() {
                 aria-label={`Visit ${brand.name}`}
                 className="atlas-nav-swatch"
                 style={{ background: brand.accentHex }}
+                onClick={(e) => navigateToBrand(brand.route, e)}
               />
             ))}
           </div>
@@ -79,7 +82,14 @@ export function AtlasNav() {
               <a key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</a>
             ))}
             {atlasGateways.map((brand) => (
-              <Link key={brand.id} href={brand.route} onClick={() => setOpen(false)}>
+              <Link
+                key={brand.id}
+                href={brand.route}
+                onClick={(e) => {
+                  setOpen(false);
+                  navigateToBrand(brand.route, e);
+                }}
+              >
                 {brand.index} · {brand.name}
               </Link>
             ))}

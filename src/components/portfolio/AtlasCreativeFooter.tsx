@@ -1,9 +1,13 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
 import { atlasGateways, atlasMeta } from "@/data/atlas";
 import { ArrowRightIcon } from "@/components/brand/BrandMotifs";
+import { useBrandTransition } from "@/components/transitions/BrandTransitionProvider";
 
 export function AtlasCreativeFooter() {
+  const { navigateToBrand } = useBrandTransition();
   return (
     <footer className="atlas-book-footer">
       <div className="ea-container-wide">
@@ -37,6 +41,7 @@ export function AtlasCreativeFooter() {
                   href={brand.route}
                   className="atlas-ledger-row"
                   style={{ ["--row-accent" as string]: brand.accentHex }}
+                  onClick={(e) => navigateToBrand(brand.route, e)}
                 >
                   <span className="atlas-ledger-num">{brand.index}</span>
                   <div className="atlas-ledger-info">

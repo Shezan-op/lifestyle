@@ -18,6 +18,8 @@ import { Reveal } from "@/components/common/Reveal";
 import { ProductDetailsModal } from "@/components/product/ProductDetailsModal";
 import { SocialShowcase } from "@/components/social/SocialShowcase";
 import { NivaCreativeFooter } from "@/components/niva/NivaCreativeFooter";
+import { BrandConceptsShowcase } from "@/components/concepts/BrandConceptsShowcase";
+import { brandConcepts } from "@/data/concepts";
 
 export function NivaPageClient() {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
@@ -259,6 +261,8 @@ export function NivaPageClient() {
           brandName={nivaMeta.name}
           items={nivaSocial}
         />
+        {/* BRAND GROWTH CONCEPTS */}
+        <BrandConceptsShowcase config={brandConcepts.niva} />
       </main>
 
       {/* SECTION 10: CREATIVE ARCHITECTURAL FOOTER */}

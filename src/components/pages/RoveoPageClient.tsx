@@ -18,6 +18,8 @@ import { Reveal } from "@/components/common/Reveal";
 import { ProductDetailsModal } from "@/components/product/ProductDetailsModal";
 import { SocialShowcase } from "@/components/social/SocialShowcase";
 import { RoveoCreativeFooter } from "@/components/roveo/RoveoCreativeFooter";
+import { BrandConceptsShowcase } from "@/components/concepts/BrandConceptsShowcase";
+import { brandConcepts } from "@/data/concepts";
 
 export function RoveoPageClient() {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
@@ -249,6 +251,8 @@ export function RoveoPageClient() {
           brandName={roveoMeta.name}
           items={roveoSocial}
         />
+        {/* BRAND GROWTH CONCEPTS */}
+        <BrandConceptsShowcase config={brandConcepts.roveo} />
       </main>
 
       {/* SECTION 10: CREATIVE TRACK FOOTER */}

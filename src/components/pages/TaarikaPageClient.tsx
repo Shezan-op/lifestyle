@@ -19,6 +19,8 @@ import { ProductDetailsModal } from "@/components/product/ProductDetailsModal";
 import { TaarikaHeroCarousel } from "@/components/interactive/TaarikaHeroCarousel";
 import { SocialShowcase } from "@/components/social/SocialShowcase";
 import { TaarikaCreativeFooter } from "@/components/taarika/TaarikaCreativeFooter";
+import { BrandConceptsShowcase } from "@/components/concepts/BrandConceptsShowcase";
+import { brandConcepts } from "@/data/concepts";
 
 export function TaarikaPageClient() {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
@@ -219,6 +221,8 @@ export function TaarikaPageClient() {
           brandName={taarikaMeta.name}
           items={taarikaSocial}
         />
+        {/* BRAND GROWTH CONCEPTS */}
+        <BrandConceptsShowcase config={brandConcepts.taarika} />
       </main>
 
       {/* SECTION 9: CREATIVE HERITAGE FOOTER */}

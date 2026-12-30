@@ -1,0 +1,238 @@
+/* ==========================================================================
+   FOUR CUSTOM BRAND SPLASH / LOADER TRANSITIONS
+   ========================================================================== */
+
+.bt-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: all;
+  will-change: transform, opacity;
+  transform: translateZ(0);
+  animation: btEnter 0.42s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.bt-curtain.is-exit {
+  animation: btExit 0.48s cubic-bezier(0.7, 0, 0.3, 1) forwards;
+  pointer-events: none;
+}
+
+@keyframes btEnter {
+  from { opacity: 0; transform: scale(1.03); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes btExit {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-4%); }
+}
+
+/* Center stack */
+.bt-center {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 24px;
+  animation: btFloatUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+}
+
+@keyframes btFloatUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.bt-logo-plate {
+  padding: 16px 32px;
+  border-radius: 12px;
+  background: #faf7f0;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.bt-logo-plate img {
+  height: clamp(36px, 5vw, 56px);
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.bt-tagline {
+  font-size: clamp(0.88rem, 1.5vw, 1.08rem);
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+  max-width: 34ch;
+}
+
+.bt-loader-bar {
+  width: 140px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.bt-loader-bar span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  animation: btProgress 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes btProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ---------- 01. TAARIKA LOOM: Royal Burgundy Silk & Golden Arch ---------- */
+.bt-curtain--taarika {
+  background: radial-gradient(circle at 50% 44%, #581b2a, #3f111f 70%);
+  color: #f5efe3;
+}
+
+.bt-curtain--taarika .bt-loader-bar span {
+  background: #d6bd88;
+}
+
+.bt-taarika-arch {
+  position: absolute;
+  width: min(76vw, 420px);
+  height: auto;
+  opacity: 0.72;
+  z-index: 2;
+}
+
+.bt-draw {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: btStroke 0.9s ease-out forwards;
+}
+
+.bt-draw-delay {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: btStroke 0.7s ease-out 0.28s forwards;
+}
+
+@keyframes btStroke {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ---------- 02. OVELLE SKIN: Botanical Breathing Ripples ---------- */
+.bt-curtain--ovelle {
+  background: radial-gradient(circle at 50% 50%, #073b2c, #052f24 72%);
+  color: #f5f2e9;
+}
+
+.bt-curtain--ovelle .bt-logo-plate {
+  border-radius: 999px;
+}
+
+.bt-curtain--ovelle .bt-loader-bar span {
+  background: #a9b994;
+}
+
+.bt-ovelle-ripples {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.bt-ovelle-ripples span {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid rgba(169, 185, 148, 0.42);
+  animation: btRipple 1.3s ease-out infinite;
+}
+
+.bt-ovelle-ripples span:nth-child(1) { width: 220px; height: 220px; }
+.bt-ovelle-ripples span:nth-child(2) { width: 220px; height: 220px; animation-delay: 0.25s; }
+.bt-ovelle-ripples span:nth-child(3) { width: 220px; height: 220px; animation-delay: 0.5s; }
+
+@keyframes btRipple {
+  0% { transform: scale(0.7); opacity: 0.85; }
+  100% { transform: scale(3.2); opacity: 0; }
+}
+
+/* ---------- 03. ROVEO: Diagonal Electric-Lime Speed Wipe ---------- */
+.bt-curtain--roveo {
+  background: #080808;
+  color: #f4f3ed;
+}
+
+.bt-curtain--roveo .bt-loader-bar span {
+  background: #b7e600;
+}
+
+.bt-roveo-slash {
+  position: absolute;
+  top: -20%;
+  left: -30%;
+  width: 48%;
+  height: 150%;
+  background: #b7e600;
+  transform: skewX(-22deg) translateX(-120%);
+  opacity: 0.92;
+  z-index: 1;
+  animation: btSlash 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes btSlash {
+  0% { transform: skewX(-22deg) translateX(-120%); }
+  60% { transform: skewX(-22deg) translateX(130%); }
+  100% { transform: skewX(-22deg) translateX(320%); }
+}
+
+.bt-roveo-bg-word {
+  position: absolute;
+  font-family: var(--font-barlow-condensed), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(6rem, 24vw, 18rem);
+  color: rgba(183, 230, 0, 0.11);
+  letter-spacing: 0.04em;
+  z-index: 2;
+  user-select: none;
+}
+
+/* ---------- 04. NIVA OBJECTS: Rising Sculptural Arch Aperture ---------- */
+.bt-curtain--niva {
+  background: #24221f;
+  color: #f5f0e8;
+}
+
+.bt-curtain--niva .bt-loader-bar span {
+  background: #b9785e;
+}
+
+.bt-niva-arch {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: min(86vw, 520px);
+  height: 72vh;
+  background: linear-gradient(180deg, #b9785e 0%, #d9c6ad 100%);
+  opacity: 0.22;
+  border-radius: 999px 999px 0 0;
+  transform: translateX(-50%) translateY(30%);
+  animation: btArchRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  z-index: 2;
+}
+
+@keyframes btArchRise {
+  to { transform: translateX(-50%) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bt-curtain {
+    display: none !important;
+  }
+}

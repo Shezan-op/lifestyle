@@ -1,0 +1,877 @@
+/* ==========================================================================
+   BRAND CONCEPTS SHOWCASE (Extracted from reference chapters 01–07)
+   Automatically inherits each brand's isolated CSS variables:
+   --bg, --surface, --primary, --on-primary, --accent, --ink, --muted, --border
+   ========================================================================== */
+
+.bc-wrap {
+  width: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  border-top: 1px solid var(--border);
+}
+
+.bc-band {
+  padding: clamp(56px, 8vw, 108px) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.bc-band--surface {
+  background: var(--surface);
+}
+
+.bc-band--primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.bc-rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.72;
+  padding-bottom: 14px;
+  margin-bottom: clamp(24px, 4vw, 40px);
+  border-bottom: 1px solid currentColor;
+}
+
+.bc-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(20px, 4vw, 56px);
+  align-items: end;
+  margin-bottom: clamp(32px, 5vw, 56px);
+}
+
+.bc-head-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bc-num {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.bc-tag {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  opacity: 0.82;
+}
+
+.bc-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 4.2vw, 3.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.bc-benefit {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  opacity: 0.82;
+  max-width: 44ch;
+  justify-self: end;
+}
+
+/* CH 01: SEO & Digital Flagship */
+.bc-seo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+}
+
+.bc-laptop {
+  border: 1.5px solid var(--border-strong, var(--border));
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
+}
+
+.bc-laptop-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+}
+
+.bc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.85;
+}
+
+.bc-laptop-url {
+  margin-left: 8px;
+  opacity: 0.82;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bc-laptop-screen {
+  aspect-ratio: 16 / 10;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.bc-laptop-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bc-seo-card {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--border-strong, var(--border));
+  background: #ffffff;
+  color: #202124;
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.bc-seo-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #dadce0;
+  font-size: 0.84rem;
+  margin-bottom: 18px;
+  color: #3c4043;
+}
+
+.bc-seo-g {
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.bc-seo-site {
+  font-size: 0.76rem;
+  color: #4d5156;
+  margin-bottom: 4px;
+}
+
+.bc-seo-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1a0dab;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.bc-seo-desc {
+  font-size: 0.86rem;
+  color: #4d5156;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.bc-seo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e8eaed;
+  font-size: 0.78rem;
+  color: #1a0dab;
+}
+
+/* CH 02: Visual Bottom-Gradient Content Calendar Cards */
+.bc-calendar {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.bc-cal-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border-strong, var(--border));
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+}
+
+.bc-cal-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 16px 12px 64px;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bc-cal-card:hover .bc-cal-img {
+  transform: scale(1.07);
+}
+
+.bc-cal-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--primary) 0%,
+    rgba(0, 0, 0, 0.62) 34%,
+    transparent 64%
+  );
+  pointer-events: none;
+}
+
+.bc-cal-day-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.bc-cal-content {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  color: var(--on-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bc-cal-format {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+
+.bc-cal-topic {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  opacity: 0.88;
+}
+
+/* CH 03: Elevated Designer Brand Book */
+.bc-brandbook {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(20px, 3vw, 36px);
+  align-items: stretch;
+}
+
+.bc-palette-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.bc-palette-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.bc-palette-fill {
+  flex: 1 1 180px;
+  min-height: 180px;
+}
+
+.bc-palette-meta {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bc-palette-role {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.bc-specimen {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(24px, 3.5vw, 36px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  gap: 24px;
+}
+
+.bc-specimen__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.bc-specimen__aa {
+  font-family: var(--font-display);
+  font-size: clamp(4.2rem, 8vw, 6.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.bc-specimen__img {
+  width: 112px;
+  height: 132px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg);
+  padding: 8px;
+  flex-shrink: 0;
+}
+
+.bc-specimen__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bc-specimen__family {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.bc-specimen__note {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.84;
+}
+
+@media (max-width: 960px) {
+  .bc-brandbook {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bc-palette-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* CH 03: Brand Identity System (Swatches + Type Specimen) */
+.bc-identity-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+
+.bc-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.bc-swatch-block {
+  aspect-ratio: 1 / 1.15;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 10px;
+}
+
+.bc-swatch-name {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.bc-swatch-hex {
+  display: block;
+  font-size: 0.72rem;
+  opacity: 0.72;
+  letter-spacing: 0.06em;
+}
+
+.bc-type-spec {
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.bc-type-big {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+/* CH 05: WhatsApp Quiet Assistant Thread */
+.bc-wa-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+
+.bc-wa-points {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+  border-top: 1px solid var(--border-strong, var(--border));
+}
+
+.bc-wa-point {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-strong, var(--border));
+}
+
+.bc-wa-point strong {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.35rem;
+}
+
+.bc-wa-point span {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.bc-wa-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.bc-wa-card {
+  border: 1px solid var(--border-strong, var(--border));
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.12);
+}
+
+.bc-wa-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.bc-wa-replay {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bc-wa-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 260px;
+}
+
+.bc-wa-msg {
+  max-width: 84%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.bc-wa-msg.is-hidden {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.bc-wa-msg--in {
+  align-self: flex-start;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+.bc-wa-msg--out {
+  align-self: flex-end;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.bc-wa-time {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.66rem;
+  opacity: 0.7;
+}
+
+/* CH 05: Side-by-Side Google Business Profile Comparison */
+.bc-gbp-compare {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(20px, 3vw, 32px);
+  align-items: stretch;
+}
+
+.bc-gbp-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong, var(--border));
+}
+
+.bc-gbp-card--before {
+  background: #e5e5e0;
+  color: #464642;
+}
+
+.bc-gbp-card--after {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
+}
+
+.bc-gbp-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.bc-gbp-pill {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.bc-gbp-pill--muted {
+  background: rgba(0, 0, 0, 0.08);
+  color: #464642;
+}
+
+.bc-gbp-pill--good {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.bc-gbp-status {
+  font-size: 0.72rem;
+  opacity: 0.76;
+}
+
+.bc-gbp-no-photo {
+  height: 190px;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(0, 0, 0, 0.04),
+    rgba(0, 0, 0, 0.04) 10px,
+    rgba(0, 0, 0, 0.08) 10px,
+    rgba(0, 0, 0, 0.08) 20px
+  );
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.bc-gbp-cover {
+  position: relative;
+  height: 220px;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.bc-gbp-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px 16px 44px;
+}
+
+.bc-gbp-cover__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--primary) 0%, transparent 62%);
+  pointer-events: none;
+}
+
+.bc-gbp-cover__meta {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 14px;
+  color: var(--on-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bc-gbp-cover__meta strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1.05;
+}
+
+.bc-gbp-cover__meta small {
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+.bc-gbp-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bc-gbp-name {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+}
+
+.bc-gbp-sub {
+  font-size: 0.88rem;
+  opacity: 0.8;
+}
+
+.bc-gbp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bc-gbp-actions span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong, var(--border));
+  background: var(--bg);
+}
+
+.bc-gbp-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.bc-gbp-checks--bad li::before {
+  content: "–  ";
+  opacity: 0.6;
+}
+
+.bc-gbp-checks--good li::before {
+  content: "✓  ";
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .bc-gbp-compare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* CH 06: Connected Editorial Timeline Journey */
+.bc-journey-timeline {
+  position: relative;
+  padding-top: 24px;
+}
+
+.bc-journey-rail {
+  position: absolute;
+  top: 7px;
+  left: 24px;
+  right: 24px;
+  height: 1.5px;
+  background: linear-gradient(90deg, var(--accent), rgba(255, 255, 255, 0.28), var(--accent));
+  pointer-events: none;
+}
+
+.bc-journey {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 24px);
+}
+
+.bc-journey-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(24px, 3vw, 32px);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.bc-journey-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.bc-journey-dot {
+  position: absolute;
+  top: -22px;
+  left: 28px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--primary);
+}
+
+.bc-journey-watermark {
+  position: absolute;
+  top: 6px;
+  right: 16px;
+  font-family: var(--font-display);
+  font-size: 5.5rem;
+  line-height: 0.85;
+  color: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+  user-select: none;
+}
+
+.bc-journey-num {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.bc-journey-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.65rem, 2.4vw, 2.1rem);
+  line-height: 1.05;
+}
+
+.bc-journey-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.84;
+  flex: 1;
+}
+
+.bc-journey-tag {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .bc-journey-rail,
+  .bc-journey-dot {
+    display: none;
+  }
+
+  .bc-journey-timeline {
+    padding-top: 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .bc-head,
+  .bc-seo-grid,
+  .bc-identity-grid,
+  .bc-wa-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bc-benefit {
+    justify-self: start;
+  }
+
+  .bc-calendar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bc-journey,
+  .bc-swatches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .bc-calendar,
+  .bc-wa-points,
+  .bc-journey {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bc-ba-slider {
+    min-height: 310px;
+  }
+}
